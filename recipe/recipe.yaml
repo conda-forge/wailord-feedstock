@@ -3,6 +3,7 @@ schema_version: 1
 context:
   name: wailord
   version: "0.2.0"
+  python_min: "3.11"
 
 package:
   name: ${{ name }}
@@ -24,8 +25,8 @@ requirements:
     - hatchling
   run:
     - python >=${{ python_min }}
-    - rgpycrumbs >=1.9.18
-    - chemparseplot >=1.9.8
+    - rgpycrumbs >=1.10.10
+    - chemparseplot >=1.9.17
     - pint >=0.22
     - pint-pandas >=0.5
     - numpy >=1.26
