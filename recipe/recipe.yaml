@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: wailord
-  version: "0.2.0"
+  version: "0.3.0"
   python_min: "3.11"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: e730674e04b80c557ba1825fe392bfcb3ce144f3a40223e1ad2e3e9c47864010
+  sha256: 6b5b6022473ab83af1a69a3cc66ab715e135c4fb0efe92a9cc5d45cbefce7341
 
 build:
   noarch: python
