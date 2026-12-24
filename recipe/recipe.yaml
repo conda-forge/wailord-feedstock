@@ -26,7 +26,7 @@ requirements:
   run:
     - python >=${{ python_min }}
     - rgpycrumbs >=1.10.10
-    - chemparseplot >=1.9.17
+    - chemparseplot >=1.16.0
     - pint >=0.22
     - pint-pandas >=0.5
     - numpy >=1.26
